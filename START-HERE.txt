@@ -1,0 +1,25 @@
+Relay 2.1 • Ubuntu desktop setup
+
+Extract the ZIP in Ubuntu Files. Open the folder containing install.sh.
+Right-click empty space, choose Open in Terminal and run
+
+bash install.sh
+
+Run as your normal desktop user. If Ubuntu asks for your password to install
+missing packages, type it and press Enter. Nothing appears while you type.
+Internet access and sudo are needed only if build packages are missing.
+Requires Qt 5.12 or later in the Qt 5 series and a C++17 compiler.
+
+After installation, search Show Applications for Relay Download Manager.
+Right-click the launcher for Open offline demo. If the icon does not appear,
+log out and back in. You can also open the app directly with
+
+"$HOME/.local/opt/relay-2.1/bin/relay-download-manager"
+
+Troubleshooting
+Open Relay-install.log in your Home folder for setup errors.
+This installer builds locally and installs only for your Ubuntu account.
+It does not replace system libraries or change your repository.
+Your regular downloads remain in Downloads/Relay.
+Keep the original project archive for the xv6 tests and course submission.
+This package contains only desktop build and demo files.
