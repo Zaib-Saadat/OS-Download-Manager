@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Name=Relay Download Manager
+GenericName=Download Manager
+Comment=Download files in parallel and recover interrupted transfers
+Exec=/usr/bin/relay-download-manager
+Icon=relay-download-manager
+Terminal=false
+Type=Application
+Categories=Network;FileTransfer;Qt;
+Keywords=Relay;Downloads;Files;Transfers;Queue;
+StartupWMClass=relay-download-manager
+Actions=Demo;
+
+[Desktop Action Demo]
+Name=Open offline demo
+Exec=/usr/bin/relay-download-manager --demo
